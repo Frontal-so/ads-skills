@@ -66,3 +66,8 @@ All recommendations must be grounded in the knowledge base. Before executing any
 - Performance reports -> Use xlsx skill for data-driven spreadsheets
 - Audit results -> Structured pass/fail format with action items and expected impact
 - All documents -> Professional, client-ready quality. No agency jargon, no source citations.
+
+
+---
+
+_Part of [Frontal](https://frontal.so) — free, open GTM skills for your AI agent. [Browse the library →](https://frontal.so/resources/ads)_

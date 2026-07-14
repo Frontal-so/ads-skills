@@ -101,3 +101,8 @@ Meta and LinkedIn are not competitors - they're complementary channels:
 - **LinkedIn for ABM** (company-level targeting) + **Meta for ABM extension** (via third-party tools like Primer/Metadata.io)
 - **LinkedIn for enterprise** (where precision justifies the cost) + **Meta for mid-market/SMB** (where volume and cost efficiency matter more)
 - Use cross-channel UTM remarketing to bridge the two platforms
+
+
+---
+
+_Part of [Frontal](https://frontal.so) — free, open GTM skills for your AI agent. [Browse the library →](https://frontal.so/resources/ads)_

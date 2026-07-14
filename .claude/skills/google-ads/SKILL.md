@@ -131,3 +131,8 @@ Ground all strategy in these files. Read the relevant one before advising.
 | ROAS | Revenue efficiency |
 | Search Terms (no conv) | Budget waste |
 | Top Impression % | Ad position competitiveness |
+
+
+---
+
+_Part of [Frontal](https://frontal.so) — free, open GTM skills for your AI agent. [Browse the library →](https://frontal.so/resources/ads)_
